@@ -1,0 +1,11 @@
+# Example persona. Copy this file for each scenario in README step 7.
+name: corrector
+description: Gives their surname, then corrects the spelling during the read-back.
+behaviour: |
+  Answer questions normally. Say your last name is Davies.
+  When the agent reads the record back, interrupt and say it should be D-A-V-I-S, not D-A-V-I-E-S.
+language: en
+expected_record:
+  # TODO: fill with fields from docs/SPEC.md
+  last_name: Davis
+expect_saved: true

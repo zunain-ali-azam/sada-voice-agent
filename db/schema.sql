@@ -1,0 +1,8 @@
+-- Patients table. Mirror every rule in core/models.py with a CHECK constraint,
+-- so bad data is refused even if a code path skips validation.
+--
+-- TODO (README step 1):
+-- id UUID primary key
+-- one column per field in docs/SPEC.md
+-- created_at, updated_at, deleted_at (soft delete)
+-- unique index on phone where deleted_at is null
